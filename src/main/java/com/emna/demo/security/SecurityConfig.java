@@ -37,6 +37,8 @@ public class SecurityConfig {
                 .requestMatchers(HttpMethod.GET, "/api/history/me").authenticated()
                 .requestMatchers("/api/history/**").hasAuthority("ADMIN")
                 .requestMatchers("/api/users/**").hasAuthority("ADMIN")
+                .requestMatchers("/api/profile/**").authenticated()
+                .requestMatchers("/api/admin/**").hasAuthority("ADMIN")
                 .anyRequest().authenticated()
             )
             .addFilterBefore(jwtFilter, UsernamePasswordAuthenticationFilter.class);

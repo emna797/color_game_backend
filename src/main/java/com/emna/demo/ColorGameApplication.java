@@ -1,9 +1,12 @@
 package com.emna.demo;
 
+
 import com.emna.demo.model.Role;
 import com.emna.demo.model.User;
 import com.emna.demo.service.UserService;
 import jakarta.annotation.PostConstruct;
+
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -39,4 +42,6 @@ public class ColorGameApplication {
             System.out.println("ℹ️ Admin déjà existant, aucune action.");
         }
     }
+    
+    
 }
